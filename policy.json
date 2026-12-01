@@ -1,14 +1,20 @@
 {
   "config": {
-    "cleanUrls": true,
-    "trailingSlash": false,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -17,6 +23,19 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
           }
         ]
       }
@@ -53,6 +72,7 @@
     }
   ],
   "files": [
+    "/472c8282c21c46061e79b911088970aa.txt",
     "/about/index.html",
     "/assets/detail-buffing.jpg",
     "/assets/detail-glass.jpg",
@@ -62,14 +82,56 @@
     "/assets/favicon.svg",
     "/assets/hero-route.jpg",
     "/assets/logo.svg",
+    "/assets/seo/slcc-detail-buffing-1000.webp",
+    "/assets/seo/slcc-detail-buffing-800.webp",
+    "/assets/seo/slcc-detail-buffing-900.webp",
+    "/assets/seo/slcc-detail-glass-1000.webp",
+    "/assets/seo/slcc-detail-glass-800.webp",
+    "/assets/seo/slcc-detail-glass-900.webp",
+    "/assets/seo/slcc-detail-polish-1000.webp",
+    "/assets/seo/slcc-detail-polish-800.webp",
+    "/assets/seo/slcc-detail-polish-900.webp",
+    "/assets/seo/slcc-detail-pressure-1000.webp",
+    "/assets/seo/slcc-detail-pressure-800.webp",
+    "/assets/seo/slcc-detail-pressure-900.webp",
+    "/assets/seo/slcc-detail-wet-paint-1000.webp",
+    "/assets/seo/slcc-detail-wet-paint-800.webp",
+    "/assets/seo/slcc-detail-wet-paint-900.webp",
+    "/assets/seo/slcc-service-foam-1000.webp",
+    "/assets/seo/slcc-service-foam-800.webp",
+    "/assets/seo/slcc-service-foam-900.webp",
     "/assets/service-foam.jpg",
     "/assets/service-interior.jpg",
     "/assets/service-wheel.jpg",
+    "/blog/index.html",
+    "/blog/prepare-your-car-for-a-mobile-detail/index.html",
+    "/blog/texas-pollen-season-and-your-cars-paint/index.html",
+    "/blog/wash-wax-or-detail-choosing-the-right-level/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/index.html",
+    "/locations/meadows-place-tx/exterior-car-detailing-meadows-place/index.html",
+    "/locations/meadows-place-tx/headlight-restoration-meadows-place/index.html",
+    "/locations/meadows-place-tx/index.html",
+    "/locations/meadows-place-tx/interior-car-detailing-meadows-place/index.html",
+    "/locations/meadows-place-tx/mobile-car-wash-meadows-place/index.html",
+    "/locations/sienna-missouri-city-tx/exterior-car-detailing-sienna/index.html",
+    "/locations/sienna-missouri-city-tx/headlight-restoration-sienna/index.html",
+    "/locations/sienna-missouri-city-tx/index.html",
+    "/locations/sienna-missouri-city-tx/interior-car-detailing-sienna/index.html",
+    "/locations/sienna-missouri-city-tx/mobile-car-wash-sienna/index.html",
+    "/locations/sweetwater-sugar-land-tx/exterior-car-detailing-sweetwater/index.html",
+    "/locations/sweetwater-sugar-land-tx/headlight-restoration-sweetwater/index.html",
+    "/locations/sweetwater-sugar-land-tx/index.html",
+    "/locations/sweetwater-sugar-land-tx/interior-car-detailing-sweetwater/index.html",
+    "/locations/sweetwater-sugar-land-tx/mobile-car-wash-sweetwater/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
+    "/privacy-policy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/seo-pages.css",
@@ -78,6 +140,7 @@
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/sitemap.xml",
     "/styles.css"
   ]

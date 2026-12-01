@@ -1,27 +1,50 @@
 # Sugar Land Mobile Car Detailing Company
+> Appointment-based mobile car detailing in Sugar Land, Texas: interior and exterior detailing, mobile car wash and headlight restoration, at flat rates.
 
-> Appointment-based mobile car detailing in Sugar Land, Texas.
-
-## Primary pages
-- [Homepage](https://sugarlandcardetailingcompany.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://sugarlandcardetailingcompany.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://sugarlandcardetailingcompany.shop/#local-detailing): How mobile detailing works in Sugar Land.
-
-## Verified business facts
+## Business facts
 - Business name: Sugar Land Mobile Car Detailing Company
-- Primary service area: Sugar Land, Texas
+- Address: 5725 Commonwealth Blvd, Sugar Land, TX 77479
 - Telephone: +1 346-586-1924
-- Service: Appointment-based mobile car detailing
+- Service area: Sugar Land, TX (Sweetwater), Sienna in Missouri City, Meadows Place
+- Prices: Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://sugarlandcardetailingcompany.shop/scheduling
-- Google review profile: https://g.page/r/CX_oWRgSsveZEBM/review
+- Google profile and reviews: https://www.google.com/maps?cid=11094531997838207103
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
-- [Services](https://sugarlandcardetailingcompany.shop/services/)
-- [Interior Car Detailing](https://sugarlandcardetailingcompany.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://sugarlandcardetailingcompany.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://sugarlandcardetailingcompany.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://sugarlandcardetailingcompany.shop/services/headlight-restoration/)
-- [About](https://sugarlandcardetailingcompany.shop/about/)
-- [Contact](https://sugarlandcardetailingcompany.shop/contact/)
-<!-- SEO-NEXT:END -->
+## Core pages
+- [Home](https://sugarlandcardetailingcompany.shop/)
+- [Services](https://sugarlandcardetailingcompany.shop/services/): all services and flat rates
+- [Locations](https://sugarlandcardetailingcompany.shop/locations/): where we work
+- [FAQ](https://sugarlandcardetailingcompany.shop/faq/)
+- [Reviews](https://sugarlandcardetailingcompany.shop/reviews/)
+- [Gallery](https://sugarlandcardetailingcompany.shop/gallery/)
+- [About](https://sugarlandcardetailingcompany.shop/about/) and [Contact](https://sugarlandcardetailingcompany.shop/contact/)
+
+## Services
+- [Interior Car Detailing](https://sugarlandcardetailingcompany.shop/services/interior-car-detailing/): Basic Detail $200, Premium Detail $250, cabin cleaning with steam and extraction
+- [Exterior Car Detailing](https://sugarlandcardetailingcompany.shop/services/exterior-car-detailing/): Hand wash, rims, tires, jambs and spot-free dry from $50
+- [Mobile Car Wash](https://sugarlandcardetailingcompany.shop/services/mobile-car-wash/): Hand wash at your driveway, office or apartment lot
+- [Headlight Restoration](https://sugarlandcardetailingcompany.shop/services/headlight-restoration/): Outer-lens polishing for cloudy or yellowed headlights
+
+## Locations
+- [Sweetwater](https://sugarlandcardetailingcompany.shop/locations/sweetwater-sugar-land-tx/): Sweetwater, Sugar Land: driveway detailing near Highway 6
+- [Sienna](https://sugarlandcardetailingcompany.shop/locations/sienna-missouri-city-tx/): Sienna, Missouri City: mobile detailing for a large family community
+- [Meadows Place](https://sugarlandcardetailingcompany.shop/locations/meadows-place-tx/): Meadows Place: detailing for older-neighborhood streets and driveways
+
+## Services by area
+- [Interior Car Detailing in Sweetwater](https://sugarlandcardetailingcompany.shop/locations/sweetwater-sugar-land-tx/interior-car-detailing-sweetwater/)
+- [Exterior Car Detailing in Sweetwater](https://sugarlandcardetailingcompany.shop/locations/sweetwater-sugar-land-tx/exterior-car-detailing-sweetwater/)
+- [Mobile Car Wash in Sweetwater](https://sugarlandcardetailingcompany.shop/locations/sweetwater-sugar-land-tx/mobile-car-wash-sweetwater/)
+- [Headlight Restoration in Sweetwater](https://sugarlandcardetailingcompany.shop/locations/sweetwater-sugar-land-tx/headlight-restoration-sweetwater/)
+- [Interior Car Detailing in Sienna](https://sugarlandcardetailingcompany.shop/locations/sienna-missouri-city-tx/interior-car-detailing-sienna/)
+- [Exterior Car Detailing in Sienna](https://sugarlandcardetailingcompany.shop/locations/sienna-missouri-city-tx/exterior-car-detailing-sienna/)
+- [Mobile Car Wash in Sienna](https://sugarlandcardetailingcompany.shop/locations/sienna-missouri-city-tx/mobile-car-wash-sienna/)
+- [Headlight Restoration in Sienna](https://sugarlandcardetailingcompany.shop/locations/sienna-missouri-city-tx/headlight-restoration-sienna/)
+- [Interior Car Detailing in Meadows Place](https://sugarlandcardetailingcompany.shop/locations/meadows-place-tx/interior-car-detailing-meadows-place/)
+- [Exterior Car Detailing in Meadows Place](https://sugarlandcardetailingcompany.shop/locations/meadows-place-tx/exterior-car-detailing-meadows-place/)
+- [Mobile Car Wash in Meadows Place](https://sugarlandcardetailingcompany.shop/locations/meadows-place-tx/mobile-car-wash-meadows-place/)
+- [Headlight Restoration in Meadows Place](https://sugarlandcardetailingcompany.shop/locations/meadows-place-tx/headlight-restoration-meadows-place/)
+
+## Guides
+- [Texas pollen season and your car's paint](https://sugarlandcardetailingcompany.shop/blog/texas-pollen-season-and-your-cars-paint/): Pollen coats Sugar Land cars every spring. Learn what it does to paint and glass, how to remove it safely and how often to wash during peak weeks.
+- [How to prepare your car for a mobile detail](https://sugarlandcardetailingcompany.shop/blog/prepare-your-car-for-a-mobile-detail/): A practical checklist for your first mobile detail in Sugar Land: parking, access, valuables, water and power, and what to tell us so the visit goes smoothly.
+- [Wash, wax or detail: choosing the right level](https://sugarlandcardetailingcompany.shop/blog/wash-wax-or-detail-choosing-the-right-level/): A plain guide to the difference between a car wash, a wax and a full detail, with a quick way to decide which one your Sugar Land vehicle needs right now.
