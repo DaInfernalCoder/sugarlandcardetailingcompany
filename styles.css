@@ -406,7 +406,7 @@ summary {
   position: relative;
   min-height: 640px;
   overflow: hidden;
-  background: #17191a url("/assets/hero-route.jpg") center 62% / cover no-repeat;
+  background: #17191a url("/assets/hero-route-opt.webp") center 62% / cover no-repeat;
 }
 
 .hero-image-scrim {
